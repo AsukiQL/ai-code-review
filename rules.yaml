@@ -1,0 +1,42 @@
+security:
+  name: 安全检查
+  enabled: true
+  checks:
+    - SQL注入漏洞
+    - XSS跨站脚本
+    - 敏感信息泄露
+    - 硬编码密钥
+    - 不安全的文件操作
+    - 命令注入
+
+code_style:
+  name: 代码风格
+  enabled: true
+  checks:
+    - 命名规范
+    - 代码格式
+    - 注释完整性
+    - 函数复杂度
+    - 重复代码
+    - 代码可读性
+
+performance:
+  name: 性能优化
+  enabled: true
+  checks:
+    - 时间复杂度
+    - 内存使用
+    - 数据库查询优化
+    - 缓存使用
+    - 循环优化
+
+best_practices:
+  name: 最佳实践
+  enabled: true
+  checks:
+    - 错误处理
+    - 日志记录
+    - 单元测试
+    - 文档字符串
+    - 类型提示
+    - 代码复用
